@@ -233,7 +233,7 @@ function drawImage(rate, planNow, planLate, message) {
   }
 
   // 8.5 ข้อความสรุปความต่าง
-  ctx.fillStyle = "#984c36";
+  ctx.fillStyle = "#363c41";
   ctx.font = "bold 24px " + FONT;
   ctx.fillText(message, 40, 430);
 }
