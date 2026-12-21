@@ -200,7 +200,7 @@ function drawImage(rate, planNow, planLate, message) {
   ctx.fillRect(0, 0, canvas.width, canvas.height);
 
   // แถบหัวสี
-  ctx.fillStyle = "#984c36";
+  ctx.fillStyle = "#363c41";
   ctx.fillRect(0, 0, canvas.width, 90);
 
   // 8.2 หัวข้อ
